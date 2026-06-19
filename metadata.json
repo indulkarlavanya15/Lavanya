@@ -1,0 +1,6 @@
+{
+  "name": "Blue Tokai Coffee Roasters",
+  "description": "Premium specialty coffee experience featuring single-origin estates, customizable subscriptions, interactive brewing guides, and personalized coffee recommenders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
